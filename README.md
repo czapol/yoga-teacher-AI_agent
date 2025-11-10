@@ -5,6 +5,8 @@ Interactive study and teaching companion for yoga trainees and teachers.
 Ask questions about poses, sequencing, and yoga history; the app answers using your **Library documents** (vector store) and, optionally, reputable **web sources**—with clear citations and safety notes.
 
 Watch it in action: https://www.loom.com/share/340e67575956471e82269e06c8e5e692
+<img width="1659" height="800" alt="image" src="https://github.com/user-attachments/assets/6e44433b-f983-4633-9878-97b6a4f2b291" />
+
 
 > 💡 Designed to prioritize your uploaded documents first, and fall back to the web when needed.
 
